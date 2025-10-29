@@ -1,5 +1,3 @@
-# Look & Feel
-
 El juego tiene temática Pokémon y colores vivos.  
 
 ## Tipografía
