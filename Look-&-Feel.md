@@ -1,18 +1,32 @@
-El juego tiene temática Pokémon y colores vivos.  
+# 🎨 Estilo y Temática del Juego
 
-## Tipografía
+> Este juego combina la nostalgia retro con la magia del mundo Pokémon, usando colores vibrantes y animaciones dinámicas.
 
-- Fuente principal: 'Press Start 2P' de Google Fonts.
+---
 
-## Colores y estilo
+## 🔤 Tipografía
 
-- Fondo con GIF animado Pokémon.
-- Contenedores con colores pastel y borde morado.
-- Letras correctas: verde
-- Letras incorrectas: rojo
-- Resalte de letra actual: subrayado y negrita.
-- Botones interactivos con hover y sombra.
+- 🖋 **Fuente principal:** `'Press Start 2P'` de Google Fonts  
+  - Estilo pixel-art, retro y arcade.  
 
-## Frases
+---
 
-- Las frases están relacionadas con la temática Pokémon.
+## 🌈 Colores y estilo
+
+- 🌌 **Fondo:** GIF animado Pokémon que cubre toda la pantalla.  
+- 📦 **Contenedores:** Colores pastel con **bordes morados** y sombras para profundidad.  
+- ✅ **Letras correctas:** Verde  
+- ❌ **Letras incorrectas:** Rojo  
+- ✨ **Resalte de letra actual:** Subrayado y negrita  
+- 🔘 **Botones interactivos:** Efecto hover, cambio de color y sombra  
+
+---
+
+## 📝 Frases del juego
+
+- Todas las frases están **relacionadas con la temática Pokémon**.  
+- Frases adaptadas al nivel de dificultad, agregando diversión y desafío.  
+
+---
+
+🧠 *El estilo busca sumergir al jugador en un ambiente arcade-Pokémon, con colores llamativos, tipografía retro y animaciones que mejoran la experiencia de juego.*
